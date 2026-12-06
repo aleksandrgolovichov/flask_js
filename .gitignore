@@ -1,0 +1,29 @@
+# Секреты и переменные окружения
+.env
+.env.local
+*.pem
+*.key
+
+# Операционные системы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Редакторы кода и IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Зависимости и сборка
+node_modules/
+venv/
+.venv/
+dist/
+build/
+
+# Логи и временные файлы
+*.log
+*.tmp
+.cache/
+
