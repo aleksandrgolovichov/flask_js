@@ -1,3 +1,64 @@
-.helo{
-  color: red;
+.main{
+  background-image: url("../images/fild.jpeg");
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  height: calc(100vh - 113px);
+
+}
+
+.container{
+  max-width: 1200px;
+  margin: 0 auto;
+  /* padding: 0 10px; */
+
+}
+
+.menu{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  
+}
+
+.heder_list{
+  display: flex;
+  justify-content: space-around;
+}
+
+.header_list-item{
+  margin: 0 10px;
+  font-size: 20px;
+  list-style: none;
+}
+
+.header_list-link{
+  text-decoration: none;
+}
+
+.header_menu-logo{
+  width: 50%;
+}
+
+.header_list-button{
+  font-size: 25px;
+  /* padding: 30px 50px; */
+  background-color: #f58244;
+  color: darkgray;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.header_list-link:hover{
+  color: #f58244;
+  transition: 0.5s;
+}
+
+.title_main{
+  text-align: left;
+  color: orange;
+  font-size: 50px;
 }
